@@ -53,6 +53,7 @@ banner() {
 /___/\_,_/_.__/_//_/\_,_/_//_/\__/\__/_/
 
   Subdomain Discovery | Liveness | Takeover
+  Telegram: https://t.me/haxshadow
 EOF
     echo -e "  v${VERSION}${NC}"
 }
